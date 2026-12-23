@@ -1,0 +1,4 @@
+def aaa():
+
+
+# IndentationError: expected an indented block after function definition on line 1
